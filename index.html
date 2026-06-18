@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Tree Plantation Drive | CSP 2025–2026</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(to bottom,#063d2e,#0b5d3b);
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+text-align:center;
+padding:50px 20px;
+}
+
+.hero h1{
+font-size:42px;
+color:#a8ffb0;
+}
+
+.hero p{
+margin-top:15px;
+font-size:18px;
+}
+
+.video-gallery{
+width:90%;
+margin:40px auto;
+}
+
+.video-gallery h2{
+text-align:center;
+margin-bottom:25px;
+color:#9cff9c;
+}
+
+.slider{
+
+height:550px;
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:20px;
+
+box-shadow:0 0 35px rgba(0,255,120,.35);
+}
+
+.slide{
+
+position:absolute;
+
+width:100%;
+height:100%;
+
+object-fit:cover;
+
+opacity:0;
+
+transition:2s;
+}
+
+.slide.active{
+opacity:1;
+}
+
+.overlay{
+
+position:absolute;
+
+left:50%;
+top:50%;
+
+transform:
+translate(-50%,-50%);
+
+text-align:center;
+}
+
+.overlay h1{
+font-size:48px;
+}
+
+.overlay p{
+margin-top:10px;
+font-size:20px;
+}
+
+.section{
+
+width:90%;
+
+margin:35px auto;
+
+background:
+rgba(255,255,255,.08);
+
+padding:25px;
+
+border-radius:20px;
+}
+
+.section h2{
+color:#98ff98;
+margin-bottom:18px;
+}
+
+.grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(180px,1fr));
+
+gap:15px;
+}
+
+.card{
+
+background:
+rgba(255,255,255,.10);
+
+padding:18px;
+
+border-radius:12px;
+
+text-align:center;
+
+transition:.4s;
+}
+
+.card:hover{
+
+transform:
+translateY(-8px);
+
+background:
+rgba(124,252,0,.25);
+}
+
+footer{
+
+text-align:center;
+
+padding:30px;
+
+background:#083923;
+
+margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:28px;
+}
+
+.slider{
+height:320px;
+}
+
+.overlay h1{
+font-size:26px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>🌱 Tree Plantation Drive</h1>
+
+<p>
+GATES Institute of Technology<br>
+ECE Department | CSP 2025–2026
+</p>
+
+</div>
+
+<section class="video-gallery">
+
+<h2>🎥 Plantation Highlights</h2>
+
+<div class="slider">
+
+<img class="slide active" src="images/img1.jpg">
+<img class="slide" src="images/img2.jpg">
+<img class="slide" src="images/img3.jpg">
+<img class="slide" src="images/img4.jpg">
+<img class="slide" src="images/img5.jpg">
+<img class="slide" src="images/img6.jpg">
+<img class="slide" src="images/img7.jpg">
+
+<div class="overlay">
+
+<h1>Plant Trees • Protect Future 🌿</h1>
+
+<p>Community Service Project</p>
+
+</div>
+
+</div>
+
+</section>
+
+<div class="section">
+
+<h2>🌍 About Project</h2>
+
+<p>
+Tree Plantation Drive promotes environmental awareness,
+plantation techniques and sustainable development.
+Conducted at GATES Institute of Technology.
+</p>
+
+</div>
+
+<div class="section">
+
+<h2>🎯 Objectives</h2>
+
+<div class="grid">
+
+<div class="card">Awareness</div>
+<div class="card">Participation</div>
+<div class="card">Nursery</div>
+<div class="card">Green Growth</div>
+<div class="card">Climate</div>
+<div class="card">Sustainability</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>📅 Activities</h2>
+
+<div class="grid">
+
+<div class="card">Survey</div>
+<div class="card">Study</div>
+<div class="card">Planning</div>
+<div class="card">Plantation</div>
+<div class="card">Maintenance</div>
+<div class="card">Report</div>
+
+</div>
+
+</div>
+
+<div class="section">
+
+<h2>🏆 Outcomes</h2>
+
+<div class="grid">
+
+<div class="card">Environmental Awareness</div>
+
+<div class="card">Community Participation</div>
+
+<div class="card">Green Development</div>
+
+<div class="card">Sustainable Future</div>
+
+</div>
+
+</div>
+
+<footer>
+
+🌱 Tree Plantation Drive | CSP 2025–2026
+
+</footer>
+
+<script>
+
+let slides=
+document.querySelectorAll(".slide");
+
+let current=0;
+
+setInterval(()=>{
+
+slides[current]
+.classList.remove("active");
+
+current++;
+
+if(current>=slides.length){
+
+current=0;
+
+}
+
+slides[current]
+.classList.add("active");
+
+},3000);
+
+</script>
+
+</body>
+  </html>
